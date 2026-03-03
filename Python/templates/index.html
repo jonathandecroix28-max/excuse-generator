@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div
+    class="min-h-screen bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 flex items-center justify-center p-4">
+
+    <div class="bg-white rounded-2xl shadow-2xl p-8 max-w-md w-full transform transition-all hover:scale-[1.01]">
+
+        <h1 class="text-3xl font-extrabold text-center text-gray-800 mb-2">
+            Oups ! 😅
+        </h1>
+        <p class="text-gray-500 text-center mb-8">
+            Besoin d'une excuse rapide ?
+        </p>
+
+        <div class="bg-gray-50 border-l-4 border-indigo-500 p-4 min-h-[100px] flex items-center justify-center mb-8">
+            <p id="affichage" class="text-lg text-gray-700 italic text-center leading-relaxed">
+                Clique sur le bouton pour laisser le hasard décider...
+            </p>
+        </div>
+
+        <button id="btn-excuse"
+            class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-4 px-6 rounded-xl shadow-lg transition-all active:scale-95 focus:outline-none focus:ring-4 focus:ring-indigo-300">
+            Générer une excuse
+        </button>
+
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+{% endblock %}
